@@ -1,6 +1,6 @@
 cask "mash-harness" do
-  version "0.1.30"
-  sha256 "1ccdaf71f8a87f68b1534f76a712b604fa214f85c1627cb77734a8e7ced7db6d"
+  version "0.1.31"
+  sha256 "2c2e06815a5c160636e53c11c6a46ca66a9bdfa22ba2e6bb3c3e217c17d1ac11"
 
   url "https://github.com/diffen/homebrew-mash/releases/download/v#{version}/mash-#{version}-macos-arm64.dmg"
   name "mash"
